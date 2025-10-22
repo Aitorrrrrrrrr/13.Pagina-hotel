@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Haga su reserva</h1>
+    <form action="/procesareserva.php" method="get">
+    <fieldset>
+    
+        <legend>Datos Personales</legend>
+        <p>
+            <label for="Nom">Nombre:</label>
+            <input type="text" name="Nom" id="Nom">  
+        </p> 
+        <p>
+            <label for="Ape">Apellidos:</label>
+            <input type="text" name="Ape" id="Ape">
+        </p>
+        <p>
+            <label for="DNI">DNI</label>
+            <input type="text" name="DNI" id="DNI" placeholder=" DNI con letra">
+        </p>
+    </fieldset>
+    <fieldset>
+        <legend>Habitaciónes</legend>
+        <label for="Indi">Invidual</label>
+        <input type="radio" name="Hab" id="Indi">
+        <p>
+            <label for="Dob">Doble</label>
+            <input type="radio" name="Hab" id="Dob">
+        </p>
+        <p>
+            <label for="tri">Triple</label>
+            <input type="radio" name="Hab" id="tri">
+        </p>
+    </fieldset>
+    <fieldset>
+        <legend>Listas de personas</legend>
+        <label for="Per">Personas</label>
+        <select name="Per" id="Per">
+        <option value="1 persona" selected>1 persona</option>
+        <option value="2 personas" selected>2 perosnas</option>
+        <option value="3 personas" selected>3 personas</option>
+        </select>
+    </fieldset>
+    <fieldset>
+        <input type="checkbox" name="Masc" id="Masc" checked>Llevo mascota 
+    </fieldset>
+    <fieldset>
+        <legend>Fecha</legend>
+        <p>
+        Fecha de llegada <input type="date" name="Fecha de llegada">
+        </p>
+        Hora de llegada <input type="time" name="Hora de llegada">
+    </fieldset>
+    <input type="submit" name="Enviar">
+    <input type="reset" name="Reniciar">
+    <a href="index.html">Volver ala pagina principal</a>
+</body>
+</html>
